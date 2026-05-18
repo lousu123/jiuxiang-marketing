@@ -3,1694 +3,515 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>九巷鲜货老成都串串火锅 · 开业全渠道运营方案</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+<title>九巷鲜货老成都串串火锅 · 生态城店 | 开业营销方案</title>
 <style>
-:root {
-  --deep-red: #6B0E0E;
-  --crimson: #8B0000;
-  --gold: #CCAA44;
-  --gold-light: #F0B429;
-  --gold-dark: #B8860B;
-  --cream: #FDF6EC;
-  --cream-dark: #F5F2ED;
-  --dark: #1A0A0A;
-  --text: #2C1810;
-  --text-light: #7A5A4A;
-  --shadow: rgba(107,14,14,0.15);
-  --radius: 16px;
-}
-* { margin:0; padding:0; box-sizing:border-box; }
-html { scroll-behavior: smooth; }
-body {
-  font-family: 'Noto Sans SC', sans-serif;
-  background: var(--dark);
-  color: var(--text);
-  overflow-x: hidden;
-}
-
-/* ===== HERO SECTION ===== */
-.hero {
-  position: relative;
-  height: 100vh;
-  min-height: 600px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-}
-.hero-bg {
-  position: absolute;
-  inset: 0;
-  background: url('https://s3plus.sankuai.com/aigc-public-resources/gemini-image-generate/6a097c0b-e4b022e1-fca7e9b1-1779006475818.png') center/cover no-repeat;
-  filter: brightness(0.5) saturate(1.2);
-  transform: scale(1.1);
-  animation: heroZoom 20s ease-in-out infinite alternate;
-}
-@keyframes heroZoom {
-  0% { transform: scale(1.1); }
-  100% { transform: scale(1.2); }
-}
-.hero-overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(26,10,10,0.6) 0%, rgba(107,14,14,0.7) 50%, rgba(26,10,10,0.9) 100%);
-}
-.hero-content {
-  position: relative;
-  z-index: 2;
-  text-align: center;
-  padding: 2rem;
-  max-width: 900px;
-}
-.hero-badge {
-  display: inline-block;
-  background: var(--gold);
-  color: var(--dark);
-  padding: 0.5rem 2rem;
-  border-radius: 50px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  letter-spacing: 3px;
-  margin-bottom: 2rem;
-  animation: fadeInDown 1s ease;
-}
-.hero-title {
-  font-family: 'Noto Serif SC', serif;
-  font-size: clamp(2.5rem, 6vw, 5rem);
-  font-weight: 900;
-  color: var(--cream);
-  line-height: 1.2;
-  margin-bottom: 1rem;
-  animation: fadeInUp 1s ease 0.2s both;
-}
-.hero-title .gold { color: var(--gold); }
-.hero-subtitle {
-  font-size: clamp(1.1rem, 2vw, 1.5rem);
-  color: rgba(253,246,236,0.8);
-  font-weight: 300;
-  letter-spacing: 4px;
-  margin-bottom: 2rem;
-  animation: fadeInUp 1s ease 0.4s both;
-}
-.hero-meta {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 1rem 2rem;
-  margin-bottom: 2.5rem;
-  animation: fadeInUp 1s ease 0.6s both;
-}
-.hero-meta span {
-  color: rgba(253,246,236,0.7);
-  font-size: 0.95rem;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-.hero-meta .icon { color: var(--gold); font-size: 1.2rem; }
-.hero-cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.8rem;
-  padding: 1rem 2.5rem;
-  background: var(--gold);
-  color: var(--dark);
-  border: none;
-  border-radius: 50px;
-  font-size: 1rem;
-  font-weight: 600;
-  cursor: pointer;
-  text-decoration: none;
-  transition: all 0.3s ease;
-  animation: fadeInUp 1s ease 0.8s both;
-}
-.hero-cta:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 10px 40px rgba(204,170,68,0.3);
-}
-.scroll-indicator {
-  position: absolute;
-  bottom: 2rem;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 2;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.5rem;
-  color: rgba(253,246,236,0.5);
-  font-size: 0.75rem;
-  letter-spacing: 2px;
-  animation: bounce 2s infinite;
-}
-.scroll-indicator .arrow { font-size: 1.5rem; }
-
-/* ===== NAV ===== */
-.sticky-nav {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 100;
-  background: rgba(26,10,10,0.95);
-  backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(204,170,68,0.1);
-  transform: translateY(-100%);
-  transition: transform 0.4s ease;
-}
-.sticky-nav.visible { transform: translateY(0); }
-.nav-inner {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0.8rem 2rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-.nav-logo {
-  font-family: 'Noto Serif SC', serif;
-  color: var(--gold);
-  font-size: 1.1rem;
-  font-weight: 700;
-  white-space: nowrap;
-}
-.nav-links {
-  display: flex;
-  gap: 0.3rem;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-}
-.nav-links a {
-  color: rgba(253,246,236,0.6);
-  text-decoration: none;
-  font-size: 0.75rem;
-  padding: 0.3rem 0.6rem;
-  border-radius: 6px;
-  transition: all 0.3s ease;
-  white-space: nowrap;
-}
-.nav-links a:hover,
-.nav-links a.active {
-  color: var(--gold);
-  background: rgba(204,170,68,0.1);
-}
-
-/* ===== SECTIONS ===== */
-.section {
-  position: relative;
-  padding: 6rem 2rem;
-  background: var(--cream);
-}
-.section:nth-child(even) { background: var(--cream-dark); }
-
-.section-inner {
-  max-width: 1100px;
-  margin: 0 auto;
-}
-
-/* Section divider */
-.section-divider {
-  position: relative;
-  height: 120px;
-  background: linear-gradient(180deg, var(--cream), var(--dark));
-  overflow: hidden;
-}
-.section-divider:nth-child(even) {
-  background: linear-gradient(180deg, var(--cream-dark), var(--dark));
-}
-.section-divider::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: linear-gradient(90deg, transparent, var(--gold), transparent);
-  opacity: 0.3;
-}
-.section-divider .wave {
-  position: absolute;
-  bottom: 0;
-  width: 200%;
-  height: 60px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120'%3E%3Cpath d='M0,60 C300,120 600,0 900,60 C1050,90 1150,70 1200,60 L1200,120 L0,120 Z' fill='%23FDF6EC' opacity='0.15'/%3E%3C/svg%3E") repeat-x;
-  animation: waveMove 8s linear infinite;
-}
-@keyframes waveMove {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
-}
-
-/* ===== MODULE HEADER ===== */
-.module-header {
-  display: flex;
-  align-items: center;
-  gap: 1.5rem;
-  margin-bottom: 3rem;
-  opacity: 0;
-  transform: translateY(30px);
-  transition: all 0.8s ease;
-}
-.module-header.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-.module-number {
-  font-family: 'Noto Serif SC', serif;
-  font-size: 4rem;
-  font-weight: 900;
-  color: var(--deep-red);
-  opacity: 0.15;
-  line-height: 1;
-  min-width: 80px;
-}
-.module-title-group h2 {
-  font-family: 'Noto Serif SC', serif;
-  font-size: clamp(1.5rem, 3vw, 2rem);
-  color: var(--deep-red);
-  font-weight: 700;
-}
-.module-title-group .sub {
-  color: var(--text-light);
-  font-size: 0.9rem;
-  margin-top: 0.3rem;
-}
-.module-line {
-  flex: 1;
-  height: 1px;
-  background: linear-gradient(90deg, var(--gold), transparent);
-}
-
-/* ===== CARDS ===== */
-.card-grid {
-  display: grid;
-  gap: 1.5rem;
-}
-.card-grid-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
-.card-grid-3 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
-.card-grid-4 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
-
-.card {
-  background: white;
-  border-radius: var(--radius);
-  padding: 1.8rem;
-  box-shadow: 0 4px 20px var(--shadow);
-  opacity: 0;
-  transform: translateY(30px);
-  transition: all 0.6s ease;
-  border-top: 3px solid var(--gold);
-  position: relative;
-  overflow: hidden;
-}
-.card.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-.card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 12px 40px rgba(107,14,14,0.2);
-}
-.card-gold {
-  border-top-color: var(--deep-red);
-  background: linear-gradient(135deg, #FFFBF0, white);
-}
-.card-icon {
-  font-size: 2rem;
-  margin-bottom: 1rem;
-}
-.card h3 {
-  font-family: 'Noto Serif SC', serif;
-  font-size: 1.1rem;
-  color: var(--deep-red);
-  margin-bottom: 0.8rem;
-}
-.card h3 .highlight {
-  color: var(--gold-dark);
-  font-size: 0.9rem;
-}
-.card p, .card li {
-  color: var(--text-light);
-  font-size: 0.9rem;
-  line-height: 1.7;
-}
-.card ul { list-style: none; padding: 0; }
-.card ul li {
-  padding: 0.3rem 0;
-  padding-left: 1.2rem;
-  position: relative;
-}
-.card ul li::before {
-  content: '✦';
-  position: absolute;
-  left: 0;
-  color: var(--gold);
-  font-size: 0.7rem;
-}
-
-.price-tag {
-  display: inline-block;
-  background: var(--deep-red);
-  color: var(--gold);
-  padding: 0.3rem 1rem;
-  border-radius: 20px;
-  font-size: 1.3rem;
-  font-weight: 700;
-  font-family: 'Noto Serif SC', serif;
-  margin-top: 0.5rem;
-}
-.price-tag .original {
-  font-size: 0.8rem;
-  text-decoration: line-through;
-  color: rgba(253,246,236,0.6);
-  font-weight: 400;
-  margin-right: 0.5rem;
-}
-.price-tag .limit {
-  font-size: 0.7rem;
-  color: rgba(253,246,236,0.7);
-  font-weight: 400;
-}
-
-/* ===== STRATEGY FLOW ===== */
-.strategy-flow {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.5rem;
-  align-items: center;
-  margin: 2rem 0;
-}
-.strategy-item {
-  background: var(--deep-red);
-  color: var(--cream);
-  padding: 1rem 1.5rem;
-  border-radius: 12px;
-  font-size: 0.9rem;
-  font-weight: 500;
-  text-align: center;
-  min-width: 80px;
-  opacity: 0;
-  transform: translateY(20px);
-  animation: fadeInUp 0.6s ease forwards;
-}
-.strategy-arrow {
-  color: var(--gold);
-  font-size: 1.5rem;
-  font-weight: 300;
-}
-
-/* ===== TIMELINE ===== */
-.timeline {
-  position: relative;
-  padding: 2rem 0;
-}
-.timeline::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: 0;
-  bottom: 0;
-  width: 3px;
-  background: linear-gradient(180deg, var(--gold), var(--deep-red), var(--gold));
-  border-radius: 3px;
-}
-.timeline-item {
-  padding-left: 2rem;
-  padding-bottom: 2rem;
-  position: relative;
-  opacity: 0;
-  transform: translateX(-20px);
-  transition: all 0.6s ease;
-}
-.timeline-item.visible {
-  opacity: 1;
-  transform: translateX(0);
-}
-.timeline-item::before {
-  content: '';
-  position: absolute;
-  left: -7px;
-  top: 4px;
-  width: 17px;
-  height: 17px;
-  background: var(--gold);
-  border: 3px solid var(--cream);
-  border-radius: 50%;
-  box-shadow: 0 0 0 3px var(--deep-red);
-}
-.timeline-item .period {
-  font-size: 0.8rem;
-  color: var(--gold-dark);
-  font-weight: 600;
-  margin-bottom: 0.3rem;
-}
-.timeline-item h3 {
-  font-family: 'Noto Serif SC', serif;
-  color: var(--deep-red);
-  margin-bottom: 0.3rem;
-}
-.timeline-item p {
-  color: var(--text-light);
-  font-size: 0.9rem;
-  line-height: 1.6;
-}
-
-/* ===== BUDGET ===== */
-.budget-total {
-  text-align: center;
-  padding: 3rem;
-  background: linear-gradient(135deg, var(--deep-red), #8B1A1A);
-  border-radius: var(--radius);
-  color: var(--cream);
-  margin-top: 2rem;
-  opacity: 0;
-  transform: scale(0.95);
-  transition: all 0.6s ease;
-}
-.budget-total.visible { opacity: 1; transform: scale(1); }
-.budget-total .label {
-  font-size: 0.9rem;
-  opacity: 0.7;
-  letter-spacing: 3px;
-}
-.budget-total .amount {
-  font-family: 'Noto Serif SC', serif;
-  font-size: 4rem;
-  font-weight: 900;
-  color: var(--gold);
-  line-height: 1.2;
-  margin: 0.5rem 0;
-}
-.budget-total .note {
-  font-size: 0.85rem;
-  opacity: 0.6;
-}
-
-/* ===== KPI SECTION ===== */
-.kpi-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-  gap: 1rem;
-}
-.kpi-card {
-  background: white;
-  border-radius: 12px;
-  padding: 1.5rem;
-  text-align: center;
-  box-shadow: 0 4px 20px var(--shadow);
-  border-bottom: 3px solid var(--gold);
-  opacity: 0;
-  transform: translateY(20px);
-  transition: all 0.6s ease;
-}
-.kpi-card.visible { opacity: 1; transform: translateY(0); }
-.kpi-card .value {
-  font-family: 'Noto Serif SC', serif;
-  font-size: 1.8rem;
-  font-weight: 700;
-  color: var(--deep-red);
-}
-.kpi-card .value .small { font-size: 1rem; }
-.kpi-card .label {
-  font-size: 0.8rem;
-  color: var(--text-light);
-  margin-top: 0.3rem;
-}
-.kpi-verify {
-  margin-top: 2rem;
-  padding: 1.5rem;
-  background: rgba(204,170,68,0.1);
-  border: 1px solid rgba(204,170,68,0.3);
-  border-radius: 12px;
-  text-align: center;
-  opacity: 0;
-  transition: all 0.6s ease;
-}
-.kpi-verify.visible { opacity: 1; }
-.kpi-verify p {
-  color: var(--text-light);
-  font-size: 0.9rem;
-  line-height: 0.9rem;
-}
-.kpi-verify .check {
-  color: #22c55e;
-  font-weight: 700;
-  font-size: 1.1rem;
-}
-
-/* ===== COMPETITOR ===== */
-.competitor-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.5rem;
-}
-.competitor-card {
-  background: white;
-  border-radius: var(--radius);
-  padding: 1.5rem;
-  box-shadow: 0 4px 20px var(--shadow);
-  border-left: 4px solid var(--gold);
-  opacity: 0;
-  transform: translateX(-20px);
-  transition: all 0.6s ease;
-}
-.competitor-card.visible { opacity: 1; transform: translateX(0); }
-.competitor-card:nth-child(2) { transition-delay: 0.15s; }
-.competitor-card:nth-child(3) { transition-delay: 0.3s; }
-.competitor-card h3 {
-  font-family: 'Noto Serif SC', serif;
-  color: var(--deep-red);
-  font-size: 1rem;
-  margin-bottom: 0.5rem;
-}
-.competitor-card p {
-  color: var(--text-light);
-  font-size: 0.85rem;
-  line-height: 1.6;
-}
-.competitor-card .advantage {
-  margin-top: 0.8rem;
-  padding: 0.5rem 1rem;
-  background: rgba(204,170,68,0.1);
-  border-radius: 8px;
-  font-size: 0.8rem;
-  color: var(--gold-dark);
-}
-
-/* ===== SUMMARY ===== */
-.summary-box {
-  background: linear-gradient(135deg, var(--deep-red), #1A0A0A);
-  border-radius: var(--radius);
-  padding: 3rem;
-  color: var(--cream);
-  position: relative;
-  overflow: hidden;
-  opacity: 0;
-  transform: translateY(20px);
-  transition: all 0.6s ease;
-}
-.summary-box.visible { opacity: 1; transform: translateY(0); }
-.summary-box::before {
-  content: '🔥';
-  position: absolute;
-  top: -30px;
-  right: -30px;
-  font-size: 12rem;
-  opacity: 0.05;
-}
-.summary-box h3 {
-  font-family: 'Noto Serif SC', serif;
-  font-size: 1.5rem;
-  font-size: 1.5rem;
-  margin-bottom: 1.5rem;
-  color: var(--gold);
-}
-.summary-box p {
-  color: rgba(253,246,236,0.85);
-  line-height: 1.8;
-  font-size: 0.95rem;
-  margin-bottom: 1rem;
-}
-.summary-formula {
-  margin-top: 1.5rem;
-  padding: 1.5rem;
-  background: rgba(204,170,68,0.1);
-  border: 1px solid rgba(204,170,68,0.2);
-  border-radius: 12px;
-  text-align: center;
-}
-.summary-formula .formula {
-  font-family: 'Noto Serif SC', serif;
-  font-size: 1.1rem;
-  color: var(--gold);
-}
-.summary-formula .result {
-  font-size: 0.9rem;
-  color: rgba(253,246,236,0.7);
-  margin-top: 0.5rem;
-}
-
-/* ===== FOOTER ===== */
-.footer {
-  background: var(--dark);
-  color: rgba(253,246,236,0.4);
-  text-align: center;
-  padding: 3rem 2rem;
-  font-size: 0.85rem;
-  border-top: 1px solid rgba(204,170,68,0.1);
-}
-.footer strong {
-  color: var(--gold);
-  font-weight: 500;
-}
-
-/* ===== FLOATING PARTICLES ===== */
-.particles {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  z-index: 0;
-  overflow: hidden;
-}
-.particle {
-  position: absolute;
-  width: 6px;
-  height: 6px;
-  background: var(--gold);
-  border-radius: 50%;
-  opacity: 0;
-  animation: particleFloat 8s infinite;
-}
-@keyframes particleFloat {
-  0% { transform: translateY(100vh) scale(0); opacity: 0; }
-  10% { opacity: 0.3; }
-  90% { opacity: 0.1; }
-  100% { transform: translateY(-10vh) scale(1); opacity: 0; }
-}
-
-/* ===== ANIMATIONS ===== */
-@keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(30px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-@keyframes fadeInDown {
-  from { opacity: 0; transform: translateY(-30px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-@keyframes bounce {
-  0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
-  40% { transform: translateX(-50%) translateY(-10px); }
-  60% { transform: translateX(-50%) translateY(-5px); }
-}
-
-/* ===== RESPONSIVE ===== */
-@media (max-width: 768px) {
-  .hero-title { font-size: 2rem; }
-  .hero-meta { flex-direction: column; align-items: center; gap: 0.5rem; }
-  .section { padding: 3rem 1rem; }
-  .module-number { font-size: 2.5rem; min-width: 50px; }
-  .card-grid-2, .card-grid-3, .card-grid-4 { grid-template-columns: 1fr; }
-  .strategy-flow { flex-direction: column; }
-  .strategy-arrow { transform: rotate(90deg); }
-  .timeline::before { left: 0; }
-  .kpi-grid { grid-template-columns: repeat(2, 1fr); }
-  .summary-box { padding: 2rem; }
-  .nav-links { display: none; }
-}
-
-/* ===== HOVER GLOW EFFECT ===== */
-.glow-card {
-  position: relative;
-  transition: all 0.4s ease;
-}
-.glow-card::after {
-  content: '';
-  position: absolute;
-  inset: -1px;
-  border-radius: var(--radius);
-  background: linear-gradient(135deg, var(--gold), transparent, var(--deep-red));
-  opacity: 0;
-  z-index: -1;
-  transition: opacity 0.4s ease;
-}
-.glow-card:hover::after { opacity: 0.5; }
-
-/* ===== SPECIAL TAGS ===== */
-.tag {
-  display: inline-block;
-  padding: 0.2rem 0.8rem;
-  border-radius: 20px;
-  font-size: 0.75rem;
-  font-weight: 500;
-}
-.tag-red { background: rgba(107,14,14,0.1); color: var(--deep-red); }
-.tag-gold { background: rgba(204,170,68,0.15); color: var(--gold-dark); }
-
-/* ===== DAYS OF WEEK ===== */
-.day-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-  gap: 0.8rem;
-}
-.day-card {
-  text-align: center;
-  padding: 1rem;
-  background: white;
-  border-radius: 10px;
-  box-shadow: 0 2px 10px var(--shadow);
-  transition: all 0.3s ease;
-  border-top: 2px solid var(--gold);
-  opacity: 0;
-  transform: translateY(10px);
-}
-.day-card.visible { opacity: 1; transform: translateY(0); }
-.day-card:hover { transform: translateY(-3px); }
-.day-card .day {
-  font-family: 'Noto Serif SC', serif;
-  color: var(--deep-red);
-  font-weight: 700;
-  font-size: 0.9rem;
-}
-.day-card .activity {
-  font-size: 0.75rem;
-  color: var(--text-light);
-  margin-top: 0.3rem;
-  line-height: 1.4;
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:'PingFang SC','Microsoft YaHei','Helvetica Neue',Arial,sans-serif;
+  background:#2a221d;color:#3c3530;line-height:1.7;overflow-x:hidden;
+}
+:root{--crimson:#B22222;--brick:#5C6B7A;--bamboo:#6B8F71;--cream:#F5F0E8;--brown:#3c3530;--gold:#D4A853;--dark:#2a221d;}
+#particle-canvas{position:fixed;top:0;left:0;width:100%;height:100%;width:100%;height:100%;pointer-events:none;z-index:9999;}
+.hero{
+  min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;
+  text-align:center;
+  background:linear-gradient(135deg,#2a221d,#3c2e28,#4a3830,#2a221d);
+  padding:2rem 1rem;position:relative;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;top:0;left:0;width:100%;height:100%;
+  background:radial-gradient(ellipse at 20% 50%,rgba(178,34,34,0.15) 0%,transparent 50%),
+              radial-gradient(ellipse at 80% 50%,rgba(107,143,113,0.1) 0%,transparent 50%);
+  pointer-events:none;
+}
+.hero-lantern{position:absolute;top:0;font-size:5rem;opacity:0.3;animation:sway 3s ease-in-out infinite alternate;}
+.hero-lantern:nth-child(1){left:8%;animation-delay:0s}
+.hero-lantern:nth-child(2){right:8%;animation-delay:1.5s}
+@keyframes sway{0%{transform:rotate(-5deg)}100%{transform:rotate(5deg)}}
+.hero-badge{display:inline-block;background:var(--crimson);color:#fff;font-size:.85rem;letter-spacing:3px;padding:.4rem 1.6rem;border-radius:2px;margin-bottom:1.5rem;}
+.hero h1{font-size:clamp(2.2rem,6vw,4.5rem);color:#f5f0e8;text-shadow:0 4px 20px rgba(0,0,0,.5);letter-spacing:6px;line-height:1.3;}
+.hero h1 span{color:var(--gold)}
+.hero-sub{font-size:clamp(1rem,2.5vw,1.8rem);color:rgba(245,240,232,.7);margin-top:1rem;letter-spacing:8px;}
+.hero-address{color:rgba(245,240,232,.5);font-size:.95rem;margin-top:1.2rem;}
+.hero-meta{display:flex;flex-wrap:wrap;justify-content:center;margin-top:2rem;gap:1.5rem;}
+.hero-meta-item{background:rgba(245,240,232,.08);color:#f5f0e8;padding:.5rem 1.2rem;border-radius:4px;font-size:.85rem;border:1px solid rgba(245,240,232,.15)}
+.nav{position:sticky;top:0;z-index:1000;background:rgba(42,34,29,.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(245,240,232,.1);overflow-x:auto;white-space:nowrap;}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;}
+.nav a{display:inline-block;padding:.8rem 1rem;color:rgba(245,240,232,.7);text-decoration:none;font-size:.8rem;transition:all .3s;border-bottom:2px solid transparent;flex-shrink:0}
+.nav a:hover,.nav a.active{color:var(--gold);border-bottom-color:var(--gold);background:rgba(212,168,83,.05)}
+.main{max-width:1200px;margin:0 auto;padding:2rem 1rem 4rem}
+.section{
+  background:linear-gradient(135deg,#f5f0e8,#efe8dc);border-radius:12px;margin-bottom:;margin-bottom:2rem;
+  box-shadow:0 4px 30px rgba(0,0,0,.15);border:1px solid rgba(92,107,122,.15);
+  transition:transform .3s,box-shadow .3s;
+}
+.section:hover{transform:translateY(-2px);box-shadow:0 8px 40px rgba(0,0,0,.2)}
+.section-header{display:flex;align-items:center;padding:1.2rem 2rem;background:linear-gradient(135deg,var(--crimson),#8b1a1a);color:#fff;gap:1rem}
+.section-num{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.2);color:var(--crimson);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.95rem;flex-shrink:0}
+.section-header h2{flex:1;font-size:1.2rem;letter-spacing:2px;font-weight:600}
+.section-body{padding:2rem}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{background:#fff;border-radius:8px;padding:1.2rem;box-shadow:0 2px 8px rgba(0,0,0,.06);border-left:3px solid var(--bamboo);transition:all .3s}
+.card:hover{transform:translateX(4px);border-left-color:var(--crimson)}
+.card h4{color:var(--crimson);margin-bottom:.5rem;font-size:.95rem;letter-spacing:1px}
+.card p,.card li{font-size:.9rem;color:#555}
+.card ul{list-style:none;padding:0}
+.card li::before{content:'\u25B8 ';color:var(--crimson);font-weight:700}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.9rem;min-width:620px}
+th{background:var(--brick);color:#fff;padding:.7rem 1rem;text-align:left;font-weight:500}
+td{padding:.7rem 1rem;border-bottom:1px solid #e8e2d8}
+tr:nth-child(even){background:rgba(107,143,113,.05)}
+.tag{display:inline-block;padding:.2rem .8rem;margin:.15rem;border-radius:3px;font-size:12px;font-weight:500}
+.tag-red{background:rgba(178,34,34,.12);color:var(--crimson)}
+.tag-green{background:rgba(107,143,113,.15);color:#4a7a55}
+.tag-blue{background:rgba(92,107,122,.15);color:var(--brick)}
+.tag-gold{background:rgba(212,168,83,.2);color:#8a6d2b}
+.highlight{background:rgba(178,34,34,.06);padding:1rem 1.2rem;border-radius:6px;border-left:4px solid var(--crimson);margin:1rem 0;font-size:.9rem}
+.highlight-green{border-left-color:var(--bamboo);background:rgba(107,143,113,.06)}
+.warning{border-left:4px solid #e6a817;background:rgba(230,168,23,.06);padding:1rem 1.2rem;border-radius:6px}
+.bar-group{margin:1rem 0}
+.bar-item{display:flex;align-items:center;gap:1rem;margin:.6rem 0}
+.bar-label{width:90px;font-size:.85rem;font-weight:500;flex-shrink:0}
+.bar-track{flex:1;height:24px;height:24px;background:#e8e0d8;border-radius:12px;overflow:hidden}
+.bar-fill{height:100%;border-radius:12px;display:flex;align-items:center;justify-content:flex-end;padding-right:8px;color:#fff;font-size:.75rem;font-weight:600}
+.bar-crimson{background:linear-gradient(90deg,#B22222,#d43a3a)}
+.bar-bamboo{background:linear-gradient(90deg,#6B8F71,#8fb895)}
+.bar-gold{background:linear-gradient(90deg,#D4A853,#e6c47a)}
+.bar-brick{background:linear-gradient(90deg,#5C6B7A,#7a8da1)}
+.footer{background:var(--dark);color:rgba(245,240,232,.6);text-align:center;padding:2rem;font-size:.85rem;border-top:1px solid rgba(245,240,232,.05)}
+@media(max-width:768px){
+  .section-header{padding:1rem 1.2rem;gap:.8rem}
+  .section-body{padding:1.5rem 1rem}
+  .hero{padding:1.5rem}
+  .nav a{font-size:.75rem;padding:.7rem .8rem}
+  .card-grid{grid-template-columns:1fr}
+  .hero-meta{flex-direction:column;align-items:center}
 }
 </style>
 </head>
 <body>
 
-<!-- Particles -->
-<div class="particles" id="particles"></div>
+<canvas id="particle-canvas"></canvas>
 
-<!-- Sticky Nav -->
-<nav class="sticky-nav" id="stickyNav">
+<section class="hero">
+  <div class="hero-lantern">\U0001F3EE</div>
+  <div class="hero-lantern">\U0001F3EE</div>
+  <div class="hero-badge">\U0001F525 新店开业 \U0001F525</div>
+  <h1>九巷鲜货<br><span>老成都串串火锅</span></h1>
+  <div class="hero-sub">\u00B7 生态城店 \u00B7</div>
+  <p class="hero-address">\U0001F4CD 滨海新区中新生态城汇金广场1层1号60-62号商铺</p>
+  <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;justify-content:center">
+    <span class="tag tag-red" style="padding:.4rem 1rem">\U0001F3C6 暂无星级 \u00B7 新店</span>
+    <span class="tag tag-green" style="padding:.4rem 1rem">\U0001F362 老成都串串香</span>
+  </div>
+  <div class="hero-meta">
+    <span class="hero-meta-item">\U0001F4D0 约100\u33A1 \u00B7 30桌</span>
+    <span class="hero-meta-item">\U0001F4B0 人均\u00A555</span>
+    <span class="hero-meta-item">\U0001F4CD 汇金广场（新商场）</span>
+  </div>
+</section>
+
+<nav class="nav" id="main-nav">
   <div class="nav-inner">
-    <div class="nav-logo">九巷鲜货 · 开业方案</div>
-    <div class="nav-links" id="navLinks">
-      <a href="#module1">背景</a>
-      <a href="#module2">策略</a>
-      <a href="#module3">DM单</a>
-      <a href="#module4">团购</a>
-      <a href="#module5">私域</a>
-      <a href="#module6">活动</a>
-      <a href="#module7">合规</a>
-      <a href="#module8">收银</a>
-      <a href="#module9">节奏</a>
-      <a href="#module10">派发</a>
-      <a href="#module11">话术</a>
-      <a href="#module12">低谷</a>
-      <a href="#module13">收银话术</a>
-      <a href="#module14">预算</a>
-      <a href="#module15">KPI</a>
-      <a href="#module16">竞品</a>
-      <a href="#module17">总结</a>
-    </div>
+    <a href="#s1">01 背景</a><a href="#s2">02 策略</a><a href="#s3">03 DM单</a>
+    <a href="#s4">04 团购</a><a href="#s5">05 私域</a><a href="#s6">06 现场</a>
+    <a href="#s7">07 合规</a><a href="#s8">08 收银</a><a href="#s9">09 节奏</a>
+    <a href="#s10">10 派发</a><a href="#s11">11 话术</a><a href="#s12">12 低谷</a>
+    <a href="#s13">13 收银话术</a><a href="#s14">14 预算</a><a href="#s15">15 KPI</a>
+    <a href="#s16">16 竞品</a><a href="#s17">17 总结</a>
   </div>
 </nav>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <div class="hero-badge">🔥 生态城新店 · 盛大开业</div>
-    <h1 class="hero-title">
-      九巷鲜货<br>
-      <span class="gold">老成都串串火锅</span>
-    </h1>
-    <p class="hero-subtitle">开业全渠道运营方案</p>
-    <div class="hero-meta">
-      <div="" class="hero-meta">
-      <span><span class="icon">📍</span> 生态城汇金广场1层</span>
-      <span><span class="icon">📐</span> 100㎡ · 30张桌</span>
-      <span><span class="icon">💰</span> 人均 ¥60-80</span>
-      <span><span class="icon">🎯</span> 首月目标 ¥6-10万</span>
-    </div>
-    <a href="#module1" class="hero-cta">
-      查看完整方案 ↓
-    </a>
-  </div>
-  <div class="scroll-indicator">
-    <span>向下滑动</span>
-    <span class="arrow">⌄</span>
-  </div>
-</section>
+<div class="main">
 
-<!-- ===== MODULE 1: 背景概述 ===== -->
-<section class="section" id="module1">
-  <div class="section-inner">
-    <div class="module-header">
-      <div class="module-number">01</div>
-      <div class="module-title-group">
-        <h2>背景概述</h2>
-        <div class="sub">门店信息 · 市场定位 · 核心目标</div>
-      </div>
-      <div class="module-line"></div>
-    </div>
-    <div class="card-grid card-grid-2">
-      <div class="card visible">
-        <div class="card-icon">🏪</div>
-        <h3>门店信息</h3>
-        <ul>
-          <li><strong>店名：</strong>九巷鲜货老成都串串火锅（生态城店）</li>
-          <li><strong>地址：</strong>天津滨海新区生态城汇金广场1层（靠后位置）</li>
-          <li><strong>面积：</strong>约100㎡ · 30张桌 · 约75个餐位</li>
-          <li><strong>品类：</strong>老成都鲜货串串火锅</li>
-          <li><strong>评分：</strong>暂无（新店未开业）</li>
-        </ul>
-      </div>
-      <div class="card card-gold visible" style="transition-delay:0.15s">
-        <div class="card-icon">🎯</div>
-        <h3>核心定位</h3>
-        <ul>
-          <li><strong>核心客群：</strong>生态城家庭客群 + 万达商圈客流</li>
-          <li><strong>人均消费：</strong>¥60-80</li>
-          <li><strong>核心目标：</strong>围挡蓄水 → 开业引爆 → 稳定运营 → 复购锁定</li>
-          <li><strong>首月目标营收：</strong>¥6-10万</li>
-        </ul>
-      </div>
+<section class="section" id="s1">
+  <div class="section-header">
+    <div class="section-num">01</div>
+    <h2>\U0001F4CD 背景分析</h2>
+  </div>
+  <div class="section-body">
+    <div class="highlight"><strong>核心问题：</strong>汇金广场为新开业商场，位置偏后，自然客流不足，需主动引流+爆品驱动。</div>
+    <div class="card-grid">
+      <div class="card"><h4>\U0001F3EA 商场环境</h4><ul><li>中新生态城全新商场，招商期</li><li>整体客流尚在培育阶段</li><li>需借商场开业红利绑定引流</li></ul></div>
+      <div class="card"><h4>\U0001F4CD 位置劣势</h4><ul><li>铺位靠后，非主动线首层</li><li>缺乏自然过路客</li><li>需强力线上导流+线下指引</li></ul></div>
+      <div class="card"><h4>\U0001F3C6 品类机会</h4><ul><li>生态城暂无老成都风格串串火锅</li><li>人均\u00A555极具竞争力</li><li>差异化定位vs竞品</li></ul></div>
+      <div class="card"><h4>\U0001F3AF 目标客群</h4><ul><li>生态城家庭客（2-4人）</li><li>周边上班族工作餐/聚餐</li><li>大学生/年轻人打卡消费</li><li>商场流动客群</li></ul></div>
     </div>
   </div>
 </section>
 
-<div class="section-divider"><div class="wave"></div></div>
-
-<!-- ===== MODULE 2: 整体策略框架 ===== -->
-<section class="section" id="module2">
-  <div class="section-inner">
-    <div class="module-header">
-      <div class="module-number">02</div>
-      <div class="module-title-group">
-        <h2>整体策略框架</h2>
-        <div class="sub">五管齐下 · 全链路覆盖</div>
-      </div>
-      <div class="module-line"></div>
-    </div>
-    <div class="strategy-flow">
-      <div class="strategy-item" style="animation-delay:0s">🏗️ 围挡蓄水</div>
-      <span class="strategy-arrow">→</span>
-      <div class="strategy-item" style="animation-delay:0.15s">🎫 团购拉新</div>
-      <span class="strategy-arrow">→</span>
-      <div class="strategy-item" style="animation-delay:0.3s">💬 私域锁客</div>
-      <span class="strategy-arrow">→</span>
-      <div class="strategy-item" style="animation-delay:0.45s">🎉 开业活动</div>
-      <span class="strategy-arrow">→</span>
-      <div class="strategy-item" style="animation-delay:0.6s">👥 社群运营</div>
-    </div>
-    <div class="card" style="margin-top:2rem;text-align:center;border-top-color:var(--deep-red)">
-      <p style="font-size:1rem;color:var(--text);line-height:1.8">
-        <strong style="color:var(--deep-red)">核心逻辑：</strong>位置靠后需更强引流 →
-        <span class="tag tag-red">围挡+DM单双管齐下</span> →
-        <span class="tag tag-gold">"鲜货现穿"差异化定位</span> →
-        团购¥19.9引流 → 私域社群锁客 → 家庭复购 → 口碑出圈
-      </p>
+<section class="section" id="s2">
+  <div class="section-header">
+    <div class="section-num">02</div>
+    <h2>\U0001F3AF 营销策略总纲</h2>
+  </div>
+  <div class="section-body">
+    <div class="card-grid">
+      <div class="card"><h4>\U0001F525 核心定位</h4><p><p><strong>"老成都巷子文化+鲜货食材"</strong></p><p>以"市井烟火气\u00B7地道成都味"为主线，场景感+性价比+私域三板斧。</p></div>
+      <div class="card"><h4>\U0001F4CC 三大战役</h4><ul><li><b>开门红海突围战</b>（首月）：团购爆品+探店</sli><li><b>私域阵地战</b>（1-3月）：企微群+会员锁客</li><li><b>口碑持久战</b>（3月后）：复购+收藏打卡</li></ul></div>
+      <div class="card"><h4>\U0001F4A1 差异化卖点</h4><ul><li>老成都巷子装修风格</li><li>鲜货食材每日现串</li><li>人均\u00A555超高性价比</li></ul></div>
+      <div class="card"><h4>\U0001F4C8 流量漏斗</h4><div style="text-align:center;line-height:2.2"><span class="tag tag-red">曝光</span><span style="color:var(--brick);margin:0 4px">\u2192</span><span class="tag tag-gold">团购</span><span style="color:var(--brick);margin:0 4px">\u2192</span><span class="tag tag-green">到店</span><span style="color:var(--brick);margin:0 4px">\u2192</span><span class="tag tag-red">收藏</span><span style="color:var(--brick);margin:0 4px">\u2192</span><span class="tag tag-blue">私域</span><span style="color:var(--brick);margin:0 4px">\u2192</span><span class="tag tag-gold">复购裂变</span></div></div>
     </div>
   </div>
 </section>
 
-<div class="section-divider"><div class="wave"></div></div>
-
-<!-- ===== MODULE 3: DM单版面设计 ===== -->
-<section class="section" id="module3">
-  <div class="section-inner">
-    <div class="module-header">
-      <div class="module-number">03</div>
-      <div class="module-title-group">
-        <h2>DM单版面设计</h2>
-        <div class="sub">A5双面 · 128g铜版纸</div>
-      </div>
-      <div class="module-line"></div>
-    </div>
-    <div class="card-grid card-grid-2">
-      <div class="card" style="background:linear-gradient(135deg,#8B0000,#6B0E0E);color:var(--cream);border-top-color:var(--gold)">
-        <div class="card-icon" style="color:var(--gold)">🟥</div>
-        <div class="card-icon" style="color:var(--gold)">🟥</div>
-        <h3 style="color:var(--gold)">正面 · 中国红底</h3>
-        <ul style="color:rgba(253,246,236,0.85)">
-          <li>🔥 生态城新店 · 盛大开业 🔥</li>
-          <li><strong style="color:var(--gold)">九巷鲜货老成都串串火锅</strong></li>
-          <li>标语：鲜货现穿 · 成都老味道</li>
-          <li>双二维码并排：码①团购 / 码②领¥5券</li>
-          <li>优惠栏（金色底）：<strong>开业全场8折 · 满100送50</li>
-          <li>地址：生态城汇金广场1层</li>
-        </ul>
-      </div>
-      <div class="card" style="background:var(--cream);border-top-color:var(--gold)">
-        <div class="card-icon">⬜</div>
-        <h3>背面 · 米白底</h3>
-        <ul>
-          <li>招牌菜品展示：鲜切牛肉 · 泡椒牛肉 · 鸳鸯锅底 · 老成都酥肉</li>
-          <li>促销横幅（金色底）：凭此DM到店送老成都酸梅汤一杯</li>
-          <li>营业时间：11:00-22:00</li>
-        </ul>
-      </div>
+<section class="section" id="s3">
+  <div class="section-header">
+    <div class="section-num">03</div>
+    <h2>\U0001F4C4 DM单设计</h2>
+  </div>
+  <div class="section-body">
+    <div class="card-grid">
+      <div class="card"><h4>\U0001F3A8 视觉设计</h4><ul><li><b>主色调：</b>朱砂红+竹绿+米白</li><li><b>风格：</b>老成都复古手绘风</li><li><b>尺寸：</b>A5三折页250g铜版纸</li></ul></div>
+      <div class="card"><h4>\U0001F4CB 内容结构</h4><ul><li>封面：五折吃垮成都巷子+氛围图</li><li>内页：招牌菜品+开业活动+导航</li><li>背面：企微码+收藏打卡指引+团购码</li></ul></div>
+      <div class="card"><h4>\U0001F5A8 印量计划</h4><ul><li>首批<b>5000份</b>（商场3000+社区2000）</li><li>约\u00A50.35/份，总\u00A51,750</li></ul></div>
     </div>
   </div>
 </section>
 
-<div class="section-divider"><div class="wave"></div></div>
+<section class="section" id="s4">
+  <div class="section-header">
+    <div class="section-num">04</div>
+    <h2>\U0001F6D2 团购策略</h2>
+  </div>
+  <div class="section-body">
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>平台</th><th>产品</th><th>定价</th><th>定位</th><th>备注</th></tr></thead>
+        <tbody>
+          <tr><td rowspan="3">抖音</td><td>单人午市套餐</td><td>\u00A519.9</td><td>引流</td><td>11:00-16:00</td></tr>
+          <tr><td>双人畅吃</td><td>\u00A588</td><td>爆款</td><td>原\u00A5156/5.6折</td></tr>
+          <tr><td>四人欢聚</td><td>\u00A5168</td><td>利润</td><td>原\u00A5300+/5.5折</td></tr>
+          <tr><td rowspan="2">美团</td><td>双人精品</td><td>\u00A595</td><td>主推</td><td>差异化</td></tr>
+          <tr><td>50代100券</td><td>\u00A550</td><td>引流</td><td>限大厅桌限1</td></tr>
+          <tr><td>点评</td><td>收藏打卡饮品</td><td>免费</td><td>促收藏</td><td>酸梅汤/唯怡</td></tr>
+          <tr><td>小红书</td><td>KOC探店</td><td>免费/5折</td><td>品牌曝光</td><td>20-30位达人</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="highlight" style="margin-top:1rem"><b>策略：</b>抖音为主美团为辅。开业前3天上架，首周冲GMV。</div>
+  </div>
+</section>
 
-<!-- ===== MODULE 4: 大众点评团购设计 ===== -->
-<section class="section" id="module4">
-  <div class="section-inner">
-    <div class="module-header">
-      <div class="module-number">04</div>
-      <div class="module-title-group">
-        <h2>大众点评团购设计</h2>
-        <div class="sub">4档套餐 · 阶梯定价 · 限量抢购</div>
-      </div>
-      <div class="module-line"></div>
-    </div>
-    <div class="card-grid card-grid-4">
-      <div class="card" style="text-align:center">
-        <div class="card-icon">🥢</div>
-        <h3>单人尝鲜锅</h3>
-        <p>小锅底+50签+小料+酸梅汤</p>
-        <div class="price-tag">¥19.9 <span class="original">¥55</span><br><span class="limit">限量600份 · 引流款</span></div>
-      </div>
-      <div class="card card-gold" style="text-align:center">
-        <div class="card-icon">👫</div>
-        <h3>双人鲜货套餐</h3>
-        <p>鸳鸯锅+100签+酸梅汤×2+小料×2+酥肉</p>
-        <div class="price-tag">¥59.9 <span class="original">¥110</span><br><span class="limit">限量400份 · 主推款</span></div>
-      </div>
-      <div class="card" style="text-align:center;border-top-color:var(--deep-red)">
-        <div class="card-icon">👨‍👩‍👧</div>
-        <h3>三人家庭套餐</h3>
-        <p>鸳鸯锅+150签+饮品×3+小料×3+酥肉+毛肚</p>
-        <div class="price-tag">¥89 <span class="original">¥170</span><br><span class="limit">限量200份 · 爆款</span></div>
-      </div>
-      <div class="card card-gold" style="text-align:center">
-        <div class="card-icon">👥</div>
-        <h3>四人聚餐套餐</h3>
-        <p>鸳鸯锅+200签+饮品×4+小料×4+酥肉+毛肚+鸭肠</p>
-        <div class="price-tag">¥129 <span class="original">¥230</span><br><span class="limit">限量100份 · 利润款</span></div>
-      </div>
-    </div>
-    <div class="card" style="margin-top:1.5rem;text-align:center;background:rgba(204,170,68,0.08);border-top-color:var(--gold)">
-      <p style="color:var(--text-light)">
-        <strong>定价策略：</strong>¥19.9引流 → ¥59.9主推 → ¥89爆款 → ¥129利润款
-        <span style="margin:0 1rem;color:var(--gold)">|</span>
-        <strong>有效期：</strong>开业后30天
-        <span style="margin:0 1rem;color:var(--gold)">|</span>
-        <strong>每人限购：</strong>1份
-      </p>
+<section class="section" id="s5">
+  <div class="section-header">
+    <div class="section-num">05</div>
+    <h2>\U0001F4AC 私域运营</h2>
+  </div>
+  <div class="section-body">
+    <div class="card-grid">
+      <div class="card"><h4>\U0001F4F1 企微群</h4><ul><li>"九巷鲜货\u00B7老成都吃货群"</li><li>入群福利：收藏打卡+扫码\u2192酸梅汤1扎</li><li>周三会员日8折、月抽霸王餐</li><li>2-3条/周</li></ul></div>
+      <div class="card"><h4>\U0001F381 会员体系</h4><ul><li>充200送30/充500送100/充1000送250</li><li>\u00A51=1分,500分抵\u00A525</li><li>生日当周到店送长寿面+88折</li></ul></div>
+      <div class="card"><h4>\U0001F504 裂变</h4><ul><li>老带新双方送特色菜1份</li><li>3人成团85折</li><li>群红包手气最佳享折扣</li></ul></div>
     </div>
   </div>
 </section>
 
-<div class="section-divider"><div class="wave"></div></div>
+<section class="section" id="s6">
+  <div class="section-header">
+    <div class="section-num">06</div>
+    <h2>\U0001F3EA 现场转化</h2>
+  </div>
+  <div class="section-body">
+    <div class="card-grid">
+      <div class="card"><h4>\U0001FAA7 门头引流</h4><ul><li>开放式明档鲜货展示</li><li>灯笼+暖色灯带</li><li>商场内地贴指引</li><li>"老成都茶壶"打卡墙</li></ul></div>
+      <div class="card"><h4>\U0001FAA7 店内动线</h4><ul><li>入口\u2192明档鲜货台</li><li>等\u2192竹椅+盖碗茶</li><li>用餐\u2192暖光吊灯+竹编</li><li>墙面\u2192巷子壁画</li></ul></div>
+      <div class="card"><h4>\U0001F4F8 打卡点</h4><ul><li>"我在九巷等你下课"墙</li><li>"九巷"霓虹灯大字墙</li><li>成都方言互动墙</li></ul></div>
+      <div class="card"><h4>\U0001F3B5 氛围</h4><ul><li>民谣/老成都BGM</li><li>服务员"幺师"称呼</li><li>送盖碗茶迎客</li></ul></div>
+    </div>
+  </div>
+</section>
 
-<!-- ===== MODULE 5: 扫码领券私域方案 ===== -->
-<section class="section" id="module5">
-  <div class="section-inner">
-    <div class="module-header">
-      <div class="module-number">05</div>
-      <div class="module-title-group">
-        <h2>扫码领券私域方案</h2>
-        <div class="sub">领券链路 · 微信群运营 · 成本测算</div>
-      </div>
-      <div class="module-line"></div>
+<section class="section" id="s7">
+  <div class="section-header">
+    <div class="section-num">07</div>
+    <h2>\u26A0\uFE0F 合规审核</h2>
+  </div>
+  <div class="section-body">
+    <div class="warning" style="margin-bottom:1.2rem">
+      <b>\U0001F6AB 绝对禁止红线：</b><br>\u274C "好评/评价送东西/好评返现/写好评赠品"<br>\u2705 <b>合规替代：</b>仅引导"收藏打卡"
     </div>
-    <div class="strategy-flow" style="margin-bottom:2rem">
-      <div class="strategy-item" style="animation-delay:0s">👀 看到围挡/DM</div>
-      <span class="strategy-arrow">→</span>
-      <div class="strategy-item" style="animation-delay:0.15s">📱 扫码</div>
-      <span class="strategy-arrow">→</span>
-      <div class="strategy-item" style="animation-delay:0.3s">👥 进群</div>
-      <span class="strategy-arrow">→</span>
-      <div class="strategy-item" style="animation-delay:0.45s">🎫 领¥5券</div>
-      <span class="strategy-arrow">→</span>
-      <div class="strategy-item" style="animation-delay:0.6s">🏪 到店核销</div>
+    <div class="card-grid">
+      <div class="card"><h4>\U0001F4CB 物料合规</h4><ul><li>禁用"最、第一、首家"等极限词</li><li>团购价标明原价对比</li><li>代金券注明条件</li></ul></div>
+      <div class="card"><h4>\U0001F469\u200D\u200D\u2696\uFE0F 员工培训</h4><ul><li>全员签合规承诺书</li><li>严禁诱导虚假评价</li><li>话术只讲"收藏打卡"</li></ul></div>
+      <div class="card"><h4>\U0001F6E1\uFE0F 平台规则</h4><ul><li>抖音/美团/点评规则自查</li><li>广告法核查</li><li>食品安全公示</li></ul></div>
     </div>
-    <div class="card-grid card-grid-2">
+  </div>
+</section>
+
+<section class="section" id="s8">
+  <div class="section-header">
+    <div class="section-num">08</div>
+    <h2>\U0001F4B3 收银设置</h2>
+  </div>
+  <div class="section-body">
+    <div class="card-grid">
+      <div class="card"><h4>\U0001F9FE 收银系统</h4><ul><li>推荐美团收银/客如云</li><li>团购核销自动对账</li><li>会员储值与积分打通</li><li>收藏引导弹窗</li></ul></div>
+      <div class="card"><h4>\U0001F517 支付渠道</h4><ul><li>微信/支付宝/银联</li><li>抖音POI核销直连</li><li>美团/点评聚合支付</li></ul></div>
+      <div class="card"><h4>\U0001F4CA 数据看板</h4><ul><li>每日核销率/转化率</li><li>团购券时段分析</li><li>会员充值日报</li><li>低谷桌数统计</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="s9">
+  <div class="section-header">
+    <div class="section-num">09</div>
+    <h2>\U0001F4C5 节奏规划</h2>
+  </div>
+  <div class="section-body">
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>阶段</th><th>时间</th><th>核心动作</th><th>KPI</th></tr></thead>
+        <tbody>
+          <tr><td><span class="tag tag-red">预热</span></td><td>前14天</td><td>抖音预热+探店+DM投放</td><td>曝光10万+</td></tr>
+          <tr><td><span class="tag tag-gold">引爆</span></td><td>第1-7天</td><td>团购上线+直播+商场联动</td><td>核销300单</td></tr>
+          <tr><td><span class="tag tag-green">持销</span></td><td>第8-30天</td><td>私域+收藏打卡激励</td><td>收藏500+</td></tr>
+          <tr><td><span class="tag tag-blue">稳固</span></td><td>第31-90天</td><td>会员深化+复购+竞品应对</td><td>复购20%+</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="s10">
+  <div class="section-header">
+    <div class="section-num">10</div>
+    <h2>\U0001F4E4 派发策略</h2>
+  </div>
+  <div class="section-body">
+    <div class="card-grid">
+      <div class="card"><h4>\U0001F4EC DM单派发</h4><ul><li>商场出入口/电梯/停车场3000份</li><li>周边社区信箱2000份</li><li>学校/办公区1000份</li><li>14:00-16:00高峰派发</li></ul></div>
+      <div class="card"><h4>\U0001F4F1 线上派发</h4><ul><li>抖音本地推\u00A5200/天</li><li>小红书20-30篇</li><li>美团推广\u00A5100/天</li><li>业主群合作</li></ul></div>
+      <div class="card"><h4>\U0001F91D 异业合作</h4><ul><li>汇金商场联动</li><li>周边酒店/民宿推荐</li><li>电影院/KTV导流</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="s11">
+  <div class="section-header">
+    <div class="section-num">11</div>
+    <h2>\U0001F5E3\uFE0F 话术设计</h2>
+  </div>
+  <div class="section-body">
+    <div class="card-grid">
+      <div class="card"><h4>\U0001F6CE\uFE0F 迎宾</h4><p style="background:#f5f0e8;padding:.8rem;border-radius:6px;font-style:italic">"欢迎光临九巷鲜货！老成都巷子串串，里面请坐，先喝碗盖碗茶\uU0001F375\uFE0F"</p></div>
+      <div class="card"><h4>\U0001F481 点餐</h4><p style="background:#f5f0e8;padding:.8rem;border-radius:6px;font-style:italic">"咱们牛肉鲜货现串，今日推荐看抖音/团购更划算哦\uU0001F60A"</p></div>
+      <div class="card"><h4>\u2B50 收藏话术</h4><p style="background:#f5f0e8;padding:.8rem;border-radius:6px;font-style:italic">"味道巴适的话收藏一下支持新店开业，送您酸梅汤！"</p></div>
+      <div class="card"><h4>\U0001F504 加微</h4><p style="background:#f5f0e8;padding:.8rem;border-radius:6px;font-style:italic">"加吃货群！周三8折，新菜先知，还有霸王餐抽奖\uU0001F60A"</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="s12">
+  <div class="section-header">
+    <div class="section-num">12</div>
+    <h2>\u23F0 低谷引流</h2>
+  </div>
+  <div class="section-body">
+    <div class="highlight highlight-green"><b>核心：</b>极致性价比填满低谷（14:00-17:00、21:00后、周一-周四晚）</div>
+    <div class="card-grid">
+      <div class="card"><h4>\U0001F371 午市</h4><ul><li>"老成都下午茶"单人\u00A519.9</li><li>盖碗茶+牛肉10串+冒菜</li><li>适合上班族/逛街客</li></ul></div>
+      <div class="card"><h4>\U0001F319 晚市低谷</h4><ul><li>"周中狂欢趴"双\u00A579</li><li>指定啤酒买一送一</li><li>社群提前预告</li></ul></div>
+      <div class="card"><h4>\U0001F3AF 填充动作</h4><ul><li>抖音限时低谷团购</li><li>商场员工内购价</li><li>外卖自提折扣</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="s13">
+  <div class="section-header">
+    <div class="section-num">13</div>
+    <h2>\U0001F4AC 收银话术</h2>
+  </div>
+  <div class="section-body">
+    <div class="card-grid">
+      <div class="card"><h4>\U0001F9FE 结账</h4><p style="background:#f5f0e8;padding:.8rem;border-radius:6px;font-style:italic">"今天消费共XX元。收藏打卡送老成都酸梅汤，下次还能看新品哦\uU0001F60A"</p></div>
+      <div class="card"><h4>\U0001F3AB 储值</h4><p style="background:#f5f0e8;padding:.8rem;border-radius:6px;font-style:italic">"充200送30当餐能用，等于9折，以后每顿都打折！"</p></div>
+      <div class="card"><h4>\U0001F4F1 加群</h4><p style="background:#f5f0e8;padding:.8rem;border-radius:6px;font-style:italic">"扫码进群领专属福利券，下次超划算\uU0001F60A"</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="s14">
+  <div class="section-header">
+    <div class="section-num">14</div>
+    <h2>\U0001F4B0 预算分配</h2>
+  </div>
+  <div class="section-body">
+    <div class="bar-group">
+      <div class="bar-item"><div class="bar-label">抖音推广</div><div class="bar-track"><div class="bar-fill bar-crimson" style="width:30%">30%</div></div></div>
+      <div class="bar-item"><div class="bar-label">团购让利</div><div class="bar-track"><div class="bar-fill bar-gold" style="width:25%">25%</div></div></div>
+      <div class="bar-item"><div class="bar-label">物料印刷</div><div class="bar-track"><div class="bar-fill bar-bamboo" style="width:20%">20%</div></div></div>
+      <div class="bar-item"><div class="bar-label">私域运营</div><div class="bar-track"><div class="bar-fill bar-brick" style="width:15%">15%</div></div></div>
+      <div class="bar-item"><div class="bar-label">备用金</div><div class="bar-track"><div class="bar-fill" style="width:10%;background:#8a7a6a">10%</div></div></div>
+    </div>
+    <div class="highlight"><b>预算总计：\u00A550,000-\u00A580,000（首月）</b><br>推流\u00A56k+探店\u00A510-15k+物料\u00A55k+团购让利\u00A520-40k+私域\u00A54k+备用\u00A55k</div>
+  </div>
+</section>
+
+<section class="section" id="s15">
+  <div class="section-header">
+    <div class="section-num">15</div>
+    <h2>\U0001F3AF KPI体系</h2>
+  </div>
+  <div class="section-body">
+    <div class="card-grid">
       <div class="card">
-        <div class="card-icon">💬</div>
-        <h3>微信群运营</h3>
-        <p><strong>群名：</strong>九巷鲜货·生态城吃货群</p>
-        <div style="margin-top:0.8rem;padding:1rem;background:rgba(204,170,68,0.08);border-radius:8px;font-size:0.85rem;line-height:1.6;color:var(--text-light)">
-          🎉 欢迎加入「九巷鲜货·生态城吃货群」！<br>
-          您已成功领取 开业¥5代金券（满¥50可用）<br>
-          🏗️ 门店装修中，预计XX月XX日开业<br>
-          开业当天到店，凭加群记录免费送鲜货拼盘一份！
-        </div>
-      </div>
-      <div class="card card-gold">
-        <div class="card-icon">💰</div>
-        <h3>成本测算</h3>
-        <ul>
-          <li>¥5券核销率60%，蓄水期发券400张 → <strong>¥1,200</strong></li>
-          <li>满100送50券核销率40%，发券1500张 → <strong>¥3,000</strong></li>
-          <li><strong style="color:var(--deep-red)">合计券成本：¥4,200</strong></li>
-        </ul>
-        <p style="margin-top:0.8rem;font-size:0.85rem">
-          <strong>每日推送：</strong>上午10点菜品图 · 下午4点红包互动
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="section-divider"><div class="wave"></div></div>
-
-<!-- ===== MODULE 6: 开业现场活动设计 ===== -->
-<section class="section" id="module6">
-  <div class="section-inner">
-    <div class="module-header">
-      <div class="module-number">06</div>
-      <div class="module-title-group">
-        <h2>开业现场活动设计</h2>
-        <div class="sub">基础活动 + 专项A/B/C</div>
-      </div>
-      <div class="module-line"></div>
-    </div>
-    <div class="card-grid card-grid-2" style="margin-bottom:1.5rem">
-      <div class="card" style="text-align:center;border-top-color:var(--deep-red)">
-        <div class="card-icon">🏷️</div>
-        <h3>开业前3天</h3>
-        <p style="font-size:1.5rem;font-weight:700;color:var(--deep-red);font-family:'Noto Serif SC',serif">全场8折</p>
-      </div>
-      <div class="card card-gold" style="text-align:center">
-        <div class="card-icon">🏷️</div>
-        <h3>开业第4-7天</h3>
-        <p style="font-size:1.5rem;font-weight:700;color:var(--deep-red);font-family:'Noto Serif SC',serif">满100减20</p>
-      </div>
-    </div>
-    <div class="card-grid card-grid-3">
-      <div class="card" style="text-align:center;border-left:4px solid var(--gold)">
-        <div style="text-align
-        <div class="card-icon">🆕</div>
-        <h3>专项A · 鲜货尝鲜</h3>
-        <ul>
-          <li>到店送鲜货拼盘（每日前40桌）</li>
-          <li>围挡加群用户送酸梅汤</li>
-          <li>收藏+打卡送酥肉一份</li>
-        </ul>
-      </div>
-      <div class="card card-gold">
-        <div class="card-icon">🔄</div>
-        <h3>专项B · 复购锁定</h3>
-        <ul>
-          <li>满¥100送¥50代金券（有效期30天）</li>
-          <li>满¥150送霸王餐券（下次免费80签）</li>
-          <li>充值：充300送50 · 充500送120 · 充1000送300</li>
-        </ul>
+        <h4>\u2B50 收藏量</h4>
+        <p style="font-size:2rem;color:var(--crimson);font-weight:700">300+</p>
+        <p>大众点评/美团店铺收藏</p>
       </div>
       <div class="card">
-        <div class="card-icon">📅</div>
-        <h3>专项C · 日常引流</h3>
-        <div class="day-grid" style="margin-top:0.5rem">
-          <div class="day-card"><div class="day">周一</div><div class="activity">酸梅汤¥3</div></div>
-          <div class="day-card"><div class="day">周二</div><div class="activity">酥肉半价</div></div>
-          <div class="day-card"><div class="day">周三</div><div class="activity">毛肚¥9.9</div></div>
-          <div class="day-card"><div class="day">周四</div><div class="activity">家庭日</div></div>
-          <div class="day-card"><div class="day">周五</div><div class="activity">群红包</div></div>
-          <div class="day-card"><div class="day">周六</div><div class="activity">晒图有奖</div></div>
-          <div class="day-card"><div class="day">周日</div><div class="activity">充值满赠</div></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="section-divider"><div class="wave"></div></div>
-
-<!-- ===== MODULE 7: 大众点评合规运营 ===== -->
-<section class="section" id="module7">
-  <div class="section-inner">
-    <div class="module-header">
-      <div class="module-number">07</div>
-      <div class="module-title-group">
-        <h2>大众点评合规运营</h2>
-        <div class="sub">红线对照 · 规范操作</div>
-      </div>
-      <div class="module-line"></div>
-    </div>
-    <div class="card-grid card-grid-2">
-      <div class="card" style="border-left:4px solid #ef4444">
-        <h3>🚫 禁止行为</h3>
-        <ul>
-          <li>刷单/虚假评价</li>
-          <li>诱导好评（要求"必须好评"）</li>
-          <li>好评返现（现金/实物换好评）</li>
-          <li>虚假团购（虚标原价）</li>
-          <li>刷收藏/刷流量</li>
-        </ul>
-      </div>
-      <div class="card" style="border-left:4px solid #22c55e">
-        <h3>✅ 合规做法</h3>
-        <ul>
-          <li>引导真实消费后评价</li>
-          <li>可引导评价，不可强制</li>
-          <li>团购价需真实优惠</li>
-          <li>自然引导收藏</li>
-          <li>收银台放置点星码 · 消费后引导</li>
-        </ul>
-      </div>
-    </div>
-    </div>
-    <div class="card" style="margin-top:1.5rem;text-align:center;background:rgba(204,170,68,0.08)">
-      <p style="color:var(--text-light)">
-        💡 <strong>点星话术：</strong>"方便的话帮我们在大众点评点个星，谢谢～" · 不可强制，不可利诱
-      </p>
-    </div>
-  </div>
-</section>
-
-<div class="section-divider"><div class="wave"></div></div>
-
-<!-- ===== MODULE 8: 收银系统配合流程 ===== -->
-<section class="section" id="module8">
-  <div class="section-inner">
-    <div class="module-header">
-      <div class="module-number">08</div>
-      <div class="module-title-group">
-        <h2>收银系统配合流程</h2>
-        <div class="sub">全链路操作规范</div>
-      </div>
-      <div class="module-line"></div>
-    </div>
-    <div class="strategy-flow" style="margin-bottom:2rem">
-      <div class="strategy-item" style="animation-delay:0s;background:var(--gold);color:var(--dark)">👤 到店</div>
-      <span class="strategy-arrow">→</span>
-      <div class="strategy-item" style="animation-delay:0.1s">📱 扫码/核销</div>
-      <span class="strategy-arrow">→</span>
-      <div class="strategy-item" style="animation-delay:0.2s">🍲 消费</div>
-      <span class="strategy-arrow">→</span>
-      <div class="strategy-item" style="animation-delay:0.3s">🎫 满额赠券</div>
-      <span class="strategy-arrow">→</span>
-      <div class="strategy-item" style="animation-delay:0.4s">👥 引导加群</div>
-      <span class="strategy-arrow">→</span>
-      <div class="strategy-item" style="animation-delay:0.5s">⭐ 引导评价</div>
-    </div>
-    <div class="card">
-      <h3>收银后台设置</h3>
-      <div class="card-grid card-grid-4" style="margin-top:1rem">
-        <div style="text-align:center;padding:1rem;background:rgba(204,170,68,0.08);border-radius:10px">
-          <div style="font-size:1.5rem;margin-bottom:0.5rem">🎫</div>
-          <div style="font-size:0.85rem;color:var(--text-light)">团购录入</div>
-        </div>
-        <div style="text-align:center;padding:1rem;background:rgba(204,170,68,0.08);border-radius:10px">
-          <div style="font-size:1.5rem;margin-bottom:0.5rem">🎁">🎁</div>
-          <div style="font-size:0.85rem;color:var(--text-light)">自动赠券</div>
-        </div>
-        <div style="text-align:center;padding:1rem;background:rgba(204,170,68,0.08);border-radius:10px">
-          <div style="font-size:1.5rem;margin-bottom:0.5rem">💬</div>
-          <div style="font-size:0.85rem;color:var(--text-light)">加群领券</div>
-        </div>
-        <div style="text-align:center;padding:1rem;background:rgba(204,170,68,0.08);border-radius:10px">
-          <div style="font-size:1.5rem;margin-bottom:0.5rem">⭐</div>
-          <div style="font-size:0.85rem;color:var(--text-light)">点星码</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="section-divider"><div class="wave"></div></div>
-
-<!-- ===== MODULE 9: 活动节奏总览 ===== -->
-<section class="section" id="module9">
-  <div class="section-inner">
-    <div class="module-header">
-      <div class="module-number">09</div>
-      <div class="module-title-group">
-        <h2>活动节奏总览</h2>
-        <div class="sub">5阶段全周期规划</div>
-      </div>
-      <div class="module-line"></div>
-    </div>
-    <div class="timeline">
-      <div class="timeline-item">
-        <div class="period">开业前 30-45天</div>
-        <h3>🏗️ 围挡蓄水期</h3>
-        <p>围挡安装 → 扫码加群 → 每周剧透 → 抽奖互动</p>
-      </div>
-      <div class="timeline-item">
-        <div class="period">开业前 7天</div>
-        <h3>📢 预热期</h3>
-        <p>DM单派发 → 团购上线 → 朋友圈海报 → 群内通知</p>
-      </div>
-      <div class="timeline-item">
-        <div class="period">开业第 1-3天</div>
-        <h3>🔥 爆发期</h3>
-        <p>全场8折 → 送鲜货拼盘 → 团购引爆 → 社群狂欢</p>
-      </div>
-      <div class="timeline-item">
-        <div class="period">开业第 4-14天</div>
-        <h3>📈 积累期</h3>
-        <p>满减活动 → 复购券发放 → 社群每日运营 → 口碑积累</p>
-      </div>
-      <div class="timeline-item">
-        <div class="period">开业第 15-30天</div>
-        <h3>🌟 稳定期</h3>
-        <p>特色日活动 → 口碑维护 → 数据复盘 → 策略调整</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="section-divider"><div class="wave"></div></div>
-
-<!-- ===== MODULE 10: DM单派发策略 ===== -->
-<section class="section" id="module10">
-  <div class="section-inner">
-    <div class="module-header">
-      <div class="module-number">10</div>
-      <div class="module-title-group">
-        <h2>DM单派发策略</h2>
-        <div class="sub">8000张 · 精准覆盖</div>
-      </div>
-      <div class="module-line"></div>
-    </div>
-    <div class="card-grid card-grid-4">
-      <div class="card" style="text-align:center">
-        <div class="card-icon">🏬</div>
-        <h3>汇金广场周边</h3>
-        <div class="price-tag" style="font-size:1.5rem">2,500张</div>
-        <p style="margin-top:0.5rem">商场入口 · 停车场</p>
-      </div>
-      <div class="card card-gold" style="text-align:center">
-        <div class="card-icon">🏘️</div>
-        <h3>生态城小区</h3>
-        <div class="price-tag" style="font-size:1.5rem">3,000张</div>
-        <p style="margin-top:0.5rem">季景园/鲲玉园/鲲贝园等</p>
-      </div>
-      <div class="card" style="text-align:center">
-        <div class="card-icon">🏫</div>
-        <h3>商业街+学校</h3>
-        <div class="price-tag" style="font-size:1.5rem">1,500张</div>
-        <p style="margin-top:0.5rem">滨海小外/南开中学</p>
-      </div>
-      <div class="card card-gold" style="text-align:center">
-        <div class="card-icon">🚌</div>
-        <h3>停车场+公交站</h3>
-        <div class="price-tag" style="font-size:1.5rem">1,000张</div>
-        <p style="margin-top:0.5rem">汇金广场入口</p>
-      </div>
-    </div>
-    <div class="card" style="margin-top:1.5rem;text-align:center;background:rgba(204,170,68,0.08)">
-      <p style="color:var(--text-light)">
-        <strong>派发时间：</strong>工作日 17:00-19:00（下班高峰）<span style="margin:0 1rem;color$
-        <span style="margin:0 1rem;color:var(--gold)">|</span>
-        <strong>周末：</strong>10:00-12:00 + 15:00-18:00
-      </p>
-    </div>
-  </div>
-</section>
-
-<div class="section-divider"><div class="wave"></div></div>
-
-<!-- ===== MODULE 11+12+13: 话术 ===== -->
-<section class="section" id="module11">
-  <div class="section-inner">
-    <div class="module-header">
-      <div class="module-number">11</div>
-      <div class="module-title-group">
-        <h2>地推人员话术</h2>
-        <div class="sub">3大场景 · 标准话术</div>
-      </div>
-      <div class="module-line"></div>
-    </div>
-    <div class="card-grid card-grid-3">
-      <div class="card">
-        <div class="card-icon">🏬</div>
-        <h3>汇金广场入口</h3>
-        <div style="padding:1rem;background:rgba(204,170,68,0.06);border-radius:8px;font-size:0.85rem;line-height:1.7;color:var(--text-light)">
-          "您好，汇金广场新开了一家成都串串火锅——九巷鲜货，鲜货现穿的老味道！开业全场8折，扫码进群还能领¥5券，开业当天到店送鲜货拼盘，加个群了解一下？"
-        </div>
-      </div>
-      <div class="card card-gold">
-        <div class="card-icon">🏘️</div>
-        <h3>小区门口</h3>
-        <div style="padding:1rem;background:rgba(204,170,68,0.06);border-radius:8px;font-size:0.85rem;line-height:1.7;color:var(--text-light)">
-          "您好，咱们生态城汇金广场新开了家老成都串串火锅，鲜货现穿特别新鲜！开业有活动，扫码进群领¥5券，开业当天到店还送鲜货拼盘～"
-        </div>
+        <h4>\u2705 核销率</h4>
+        <p style="font-size:2rem;color:var(--bamboo);font-weight:700">70%+</p>
+        <p>首月团购券核销比例</p>
       </div>
       <div class="card">
-        <div class="card-icon">🏫</div>
-        <h3>学校/商业街</h3>
-        <div style="padding:1rem;background:rgba(204,170,68,0.06);border-radius:8px;font-size:0.85rem;line-height:1.7;color:var(--text-light)">
-          "您好，汇金广场新开的九巷鲜货串串火锅，成都老味道！开业全场8折，扫码进群领券，带家人来尝尝鲜～"
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="section-divider"><div class="wave"></div></div>
-
-<!-- MODULE 12: 客流低谷应对 -->
-<section class="section" id="module12">
-  <div class="section-inner">
-    <div class="module-header">
-      <div class="module-number">12</div>
-      <div class="module-title-group">
-        <h2>客流低谷应对</h2>
-        <div class="sub">全时段 · 全场景策略</div>
-      </div>
-      <div class="module-line"></div>
-    </div>
-    <div class="card-grid card-grid-4">
-      <div class="card" style="text-align:center">
-        <div class="card-icon">☀️</div>
-        <h3>周一至周四午市</h3>
-        <p>午市特价单人锅 <strong style="color:var(--deep-red);font-size:1.3rem">¥15.9</strong></p>
-        <p style="font-size:0.8rem">限量30份</p>
-      </div>
-      <div class="card card-gold" style="text-align:center">
-        <div class="card-icon">🌙</div>
-        <h3>周一至周四晚市</h3>
-        <p>家庭套餐特惠</p>
-        <p style="font-size:0.8rem">¥89→¥69 + 群内福利</p>
-      </div>
-      <div class="card" style="text-align:center">
-        <div class="card-icon">🎉</div>
-        <h3>周五晚市</h3>
-        <p>群红包预热</p>
-        <p style="font-size:0.8rem">延长至23:00</p>
-      </div>
-      <div class="card card-gold" style="text-align:center">
-        <div class="card-icon">🎊</div>
-        <h3>周六日全天</h3>
-        <p>增加人手</p>
-        <p style="font-size:0.8rem">家庭套餐重点推广</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="section-divider"><div class="wave"></div></div>
-
-<!-- MODULE 13: 收银员话术标准化 -->
-<section class="section" id="module13">
-  <div class="section-inner">
-    <div class="module-header">
-      <div class="module-number">13</div>
-      <div class="module-title-group">
-        <h2>收银员话术标准化</h2>
-        <div class="sub">进店 → 核销 → 结账 → 台卡</div>
-      </div>
-      <div class="module-line"></div>
-    </div>
-    <div class="card-grid card-grid-4">
-      <div class="card">
-        <div class="card-icon">👋</div>
-        <h3>进店话术</h3>
-        <div style="font-size:0.85rem;line-height:1.7;color:var(--text-light)">
-          "您好，欢迎光临九巷鲜货！今天开业有活动，消费满100送50代金券，下次来直接用～"
-        </div>
-      </div>
-      <div class="card card-gold">
-        <div class="card-icon">✅</div>
-        <h3>核销后话术</h3>
-        <div style="font-size:0.85rem;line-height:1.7;color:var(--text-light)">
-          "您的团购已核销，加一下咱们的吃货群，以后有活动第一时间通知您，还送¥5代金券～"
-        </div>
+        <h4>\U0001F4F1 私域沉淀</h4>
+ple" style="font-size:2rem;color:var(--brick);font-weight:700">500人</p>
+        <p>企微群累计入群</p>
       </div>
       <div class="card">
-        <div class="card-icon">🧾</div>
-        <h3>结账话术</h3>
-        <div style="font-size:0.85rem;line-height:1.7;color:var(--text-light)">
-          "今天消费了XX元，满100送您一张50元代金券，下次来带上就行！方便的话帮我们在大众点评点个星，谢谢～"
-        </div>
-      </div>
-      <div class="card card-gold">
-        <div class="card-icon">🪧</div>
-        <h3>台卡文案</h3>
-        <div style="font-size:0.85rem;line-height:1.7;color:var(--text-light)">
-          🔥 满100送50代金券 · 下次可用<br>
-          📱 加群领¥5红包 · 每日福利早知道<br>
-          🥩 鲜货现穿 · 每日新鲜到店
-        </div>
+        <h4>\U0001F504 复购率</h4>
+        <p style="font-size:2rem;color:var(--gold);font-weight:700">20%</p>
+        <p>3月内二次到店</p>
       </div>
     </div>
-    <div class="card" style="margin-top:1.5rem;text-align:center;background:rgba(204,170,68,0.08);border-top-color:var(--deep-red)">
-      <p style="color:var(--text-light)">
-        <strong>话术链：</strong>券核销 → 满额赠券 → 点星收藏 → 加群领红包 → 推荐招牌菜 → 赠券提醒
-      </p>
+    <div class="highlight" style="margin-top:1rem"><b>核心KPI：收藏300+ & 核销70%+</b> \u2014 双驱动指标</div>
+  </div>
+</section>
+
+<section class="section" id="s16">
+  <div class="section-header">
+    <div class="section-num">16</div>
+    <h2>\U0001F50D 竞品分析</h2>
+  </div>
+  <div class="section-body">
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>竞品</th><th>人均</th><th>评分</th><th>位置</th><th>优势</th><th>应对</th></tr></thead>
+        <tbody>
+          <tr><td>怪椒泥炉涮串儿</td><td>\u00A567</td><td>-</td><td>万达万国城</td><td>品牌连锁</td><td>人均低\u00A512+老成都差异化</td></tr>
+          <tr><td>屋里</td><td>\u00A520</td><td>3.6\u2605</td><td>生态城</td><td>极致低价</td><td>品质环境碾压</td></tr>
+          <tr><td>六年一班串串香</td><td>-</td><td>-</td><td>宝龙3F</td><td>怀旧风</td><td>鲜货品质+巷子文化</td></tr>
+          <tr><td>局儿烧烤火锅</td><td>\u00A576-90</td><td>-</td><td>生态城</td><td>品类广</td><td>价格+串串专项</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="highlight" style="margin-top:1rem"><b>核心优势：</b>人均\u00A555性价比+老成都巷子文化+鲜货差异化。生态城独一份。</div>
+  </div>
+</section>
+
+<section class="section" id="s17">
+  <div class="section-header">
+    <div class="section-num">17</div>
+    <h2>\U0001F4CC 执行总结</h2>
+  </div>
+  <div class="section-body">
+    <div class="card-grid">
+      <div class="card" style="grid-column:1/-1">
+        <h4>\U0001F3AC 行动纲领</h4>
+        <ol style="padding-left:1.2rem;line-height:2.2">
+          <li><b>预热铺垫：</b>前14天抖音预热+达人探店+DM单</li>
+          <li><b>引爆开业：</b>首周团购上线+推流+私域导流，冲刺300单核销</li>
+          <li><b>持续运营：</b>收藏打卡激励+企微群+会员储值，巩固复购</li>
+          <li><b>合规第一：</b>全程禁止"好评送礼"，仅引导"收藏打卡"</li>
+          <li><b>数据驱动：</b>每日盯核销率/收藏量，及时调整</li>
+        </ol>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:2rem;padding:2rem;background:rgba(178,34,34,.05);border-radius:8px;border:1px solid rgba(178,34,34,.15)">
+      <p style="font-size:1.4rem;color:var(--crimson);font-weight:700">九巷鲜货老成都串串火锅 \u00B7 生态城店</p>
+      <p style="margin-top:.5rem;color:var(--brick)">滨海新区中新生态城汇金广场1层1号60-62号商铺</p>
+      <p style="margin-top:.5rem;font-si,9rem;color:#888">\U0001F525 市井烟火气 \u00B7 地道成都味 \u00B7 开在巷子里的老味道 \U0001F525</p>
     </div>
   </div>
 </section>
 
-<div class="section-divider"><div class="wave"></div></div>
-
-<!-- MODULE 14: 预算汇总 -->
-<section class="section" id="module14">
-  <div class="section-inner">
-    <div class="module-header">
-      <div class="module-number">14</div>
-      <div class="module-title-group">
-        <h2>预算汇总</h2>
-        <div class="sub">8项费用明细</div>
-      </div>
-      <div class="module-line"></div>
-    </div>
-    <div class="card-grid card-grid-4">
-      <div class="card" style="text-align:center">
-        <div class="card-icon">🏗️</div>
-        <h3>围挡制作</h3>
-        <div class="price-tag" style="font-size:1.3rem">¥1,200</div>
-        <p style="font-size:0.75rem">8-10m喷绘布+安装</p>
-      </div>
-      <div class="card card-gold" style="text-align:center">
-        <div class="card-icon">🖨️</div>
-        <h3>DM单印刷</h3>
-        <div class="price-tag" style="font-size:1.3rem"¥800</div>
-        <p style="font-size:0.75rem">A5双面128g×8000张</p>
-      </div>
-      <div class="card" style="text-align:center">
-        <div class="card-icon">👥</div>
-        <h3>地推人员</h3>
-        <div class="price-tag" style="font-size:1.3rem">¥1,800</div>
-        <p style="font-size:0.75rem">3人×3天</p>
-      </div>
-      <div class="card card-gold" style="text-align:center">
-        <div class="card-icon">📊</div>
-        <h3>团购佣金</h3>
-        <div class="price-tag" style="font-size:1.3rem">¥1,200</div>
-        <p style="font-size:0.75rem">套餐核销佣金</p>
-      </div>
-      <div class="card" style="text-align:center">
-        <div class="card-icon">🎫</div>
-        <h3>代金券成本</h3>
-        <div class="price-tag" style="font-size:1.3rem">¥2,500</div>
-        <p style="font-size:0.75rem">预估核销成本</p>
-      </div>
-      <div class="card card-gold" style="text-align:center">
-        <div class="card-icon">🎊</div>
-        <h3>开业物料</h3>
-        <div class="price-tag" style="font-size:1.3rem">¥400</div>
-        <p style="font-size:0.75rem">海报/台卡/横幅</p>
-      </div>
-      <div class="card" style="text-align:center">
-        <div class="card-icon">💬</div>
-        <h3>社群运营</h3>
-        <div class="price-tag" style="font-size:1.3rem">¥500</div>
-        <p style="font-size:0.75rem">霸王餐+红包</p>
-      </div>
-      <div class="card card-gold" style="text-align:center">
-        <div class="card-icon">🗺️</div>
-        <h3>位置指引牌</h3>
-        <div class="price-tag" style="font-size:1.3rem">¥500</div>
-        <p style="font-size:0.75rem">入口→店内指引</p>
-      </div>
-    </div>
-    <div class="budget-total visible">
-      <div class="label">总计预算</div>
-      <div class="amount">¥8,900</div>
-      <div class="note">含位置指引牌，弥补靠后位置劣势</div>
-    </div>
-  </div>
-</section>
-
-<div class="section-divider"><div class="wave"></div></div>
-
-<!-- MODULE 15: KPI目标 -->
-<section class="section" id="module15">
-  <div class="section-inner">
-    <div class="module-header">
-      <div class="module-number">15</div>
-      <div class="module-title-group">
-        <h2>KPI目标</h2>
-        <h2>KPI目标</h2>
-        <div class="sub">量化指标 · 可衡量 · 可达成</div>
-      </div>
-      <div class="module-line"></div>
-    </div>
-    <div class="kpi-grid">
-      <div class="kpi-card">
-        <div class="value">4.0<span class="small">+</span></div>
-        <div class="label">大众点评评分</div>
-      </div>
-      <div class="kpi-card">
-        <div class="value">300<span class="small">+</span></div>
-        <div class="label">收藏量</div>
-      </div>
-      <div class="kpi-card">
-        <div class="value">70<span class="small">%+</span></div>
-        <div class="label">团购核销率</div>
-      </div>
-      <div class="kpi-card">
-        <div class="value">¥6-10<span class="small">万</span></div>
-        <div class="label">首月营收</div>
-      </div>
-      <div class="kpi-card">
-        <div class="value">800<span class="small">+</span></div>
-        <div class="label">私域加群</div>
-      </div>
-      <div class="kpi-card">
-        <div class="value">25<span class="small">%+</span></div>
-        <div class="label">30天复购率</div>
-      </div>
-    </div>
-    <div class="kpi-verify visible">
-      <p>
-        <strong style="color:var(--deep-red)">✅ KPI匹配度验证</strong><br>
-        日均营收 ¥8万÷30天 ≈ <strong>¥2,667/天</strong>
-        <span style="margin:0 1rem;color:var(--gold)">·</span>
-        客单价¥70 → <strong>日均38单</strong>
-        <span style="margin:0 1rem;color:var(--gold)">·</span>
-        30张桌·翻台率1.3次 → <span class="check">✅ 合理</span>
-      </p>
-    </div>
-  </div>
-</section>
-
-<div class="section-divider"><div class="wave"></div></div>
-
-<!-- MODULE 16: 竞品分析 -->
-<section class="section" id="module16">
-  <div class="section-inner">
-    <div class="module-header">
-      <div class="module-number">16</div>
-      <div class="module-title-group">
-        <h2>竞品分析</h2>
-        <div class="sub">周边竞品 · 差异化优势</div>
-      </div>
-      <div class="module-line"></div>
-    </div>
-    <div class="competitor-grid">
-      <div class="competitor-card">
-        <h3>🌶️ 怪椒泥炉涮串火锅</h3>
-        <p>汇金广场内同商圈竞品。<九巷成都味更地道，鲜货定位差异化</p>
-        <div class="advantage">🏆 九巷优势：鲜货现穿品质感更强</div>
-      </div>
-      <div class="competitor-card">
-        <h3>🍢 串串屋(生态城店)</h3>
-        <p>评分3.6，人均¥20。<九巷环境更好，适合家庭聚餐</p>
-        <div class="advantage">🏆 九巷优势：环境品质更高</div>
-      </div>
-      <div class="competitor-card">
-        <h3>🦐 鼎尚壹品海鲜火锅</h3>
-        <p>汇金广场2楼，海鲜品类。<可互补引流</p>
-        <div class="advantage">🏆 九巷优势：吃海鲜→下次来吃串串</div>
-      </div>
-    </div>
-    <div class="card" style="margin-top:1.5rem;background:linear-gradient(135deg,rgba(107,14,14,0.05),rgba(204,170,68,0.08));border-top-color:var(--gold)">
-      <h3 style="text-align:center;color:var(--deep-red)">✨ 核心差异化优势</h3>
-      <div class="card-grid card-grid-4" style="margin-top:1rem">
-        <div style="text-align:center;padding:1rem">
-          <div style="font-size:2rem;margin-bottom:0.5rem">🥩</div>
-          <div style="font-size:0.85rem;font-weight:600;color:var(--deep-red)">鲜货现穿</div>
-          <div style="font-size:0.75rem;color:var(--text-light)">每日新鲜到店</div>
-        </div>
-        <div style="text-align:center;padding:1rem">
-          <div style="font-size:2rem;margin-bottom:0.5rem">🌶️</div>
-          <div style="font-size:0.85rem;font-weight:600;color:var(--deep-red)">成都老味道</div>
-          <div style="font-size:0.85rem;font-weight:600;color:var(--deep-red)">成都老味道</div>
-          <div style="font-size:0.75rem;color:var(--text-light)">手工炒料</div>
-        </div>
-        <div style="text-align:center;padding:1rem">
-          <div style="font-size:2rem;margin-bottom:0.5rem">👨‍👩‍👧</div>
-          <div style="font-size:0.85rem;font-weight:600;color:var(--deep-red)">家庭友好</div>
-          <div style="font-size:0.75rem;color:var(--text-light)">套餐适配家庭</div>
-        </div>
-        <div style="text-align:center;padding:1rem">
-          <div style="font-size:2rem;margin-bottom:0.5rem">🗺️</div>
-          <div style="font-size:0.85rem;font-weight:600;color:var(--deep-red)">位置引流策略</div>
-          <div style="font-size:0.75rem;color:var(--text-light)">指引牌+精准派发</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="section-divider"><div class="wave"></div></div>
-
-<!-- MODULE 17: 总结 -->
-<section class="section" id="module17">
-  <div class="section-inner">
-    <div class="module-header">
-      <div class="module-number">17</div>
-      <div class="module-title-group">
-        <h2>总结</h2>
-        <div class="sub">核心打法 · 核心公式</div>
-      </div>
-      <div class="module-line"></div>
-    </div>
-    <div class="summary-box visible">
-      <h3>🔥 九巷鲜货 · 开业核心打法</h3>
-      <p>
-        <strong>「围挡蓄水 + 鲜货差异化 + 位置引流」</strong><br><br>
-        位置靠后需更强引流力度，装修期用围挡+DM单双管齐下蓄水，
-        开业用¥19.9团购+鲜货拼盘赠送引爆客流，
-        后续用复购券+社群每日运营锁定回头客。
-      </p>
-      <div class="summary-formula">
-        <div class="formula">
-          围挡蓄水(400-600人) × 转化率30% = 首日120-180桌 × 客单价¥70
-        </div>
-        <div class="result">
-          = <strong style="color:var(--gold-light);font-size:1.3rem">首日营收 ¥8,400 - 12,600</strong>
-        </div>
-      </div>
-      <p style="margin-top:1.5rem;text-align:right;font-size:0.85rem;opacity:0.6">
-        方案制作：美团 · 娄苏 · 2026年5月
-      </p>
-    </div>
-  </div>
-</section>
+</div>
 
 <footer class="footer">
-  <p>九巷鲜货老成都串串火锅（生态城店）· 开业全渠道运营方案</p>
-  <p style="margin-top:0.5rem">方案制作：<strong>美团 · 娄苏</strong> · 2026年5月</p>
+  <p>九巷鲜货老成都串串火锅 \u00B7 生态城店</p>
+  <p>滨海新区中新生态城汇金广场1层1号60-62号商铺</p>
+  <p>策划出品 \u00B7 2025 \u00B7 机密文件 \u00B7 仅供内部使用</p>
 </footer>
 
 <script>
-// ===== Scroll Trigger Animations =====
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
+(function(){
+  var canvas = document.getElementById('particle-canvas');
+  if(!canvas) return;
+  var ctx = canvas.getContext('2d');
+  var w = canvas.width = window.innerWidth;
+  var h = canvas.height = window.innerHeight;
+
+  var particles = [];
+  var COLORS = ['rgba(178,34,34,','rgba(107,143,113,','rgba(212,168,83,','rgba(92,107,122,','rgba(245,240,232,'];
+  var count = 50;
+
+  for(var i=0; i<count; i++){
+    particles.push({
+      x: Math.random() * w,
+      y: Math.random() * h,
+      s: 2 + Math.random() * 8,
+      c: COLORS[Math.floor(Math.random() * COLORS.length)],
+      a: 0.15 + Math.random() * 0.35,
+      angle: Math.random() * Math.PI * 2,
+      spin: (Math.random() - 0.5) * 0.03,
+      sx: -0.2 + Math.random() * 0.4,
+      sy:  sy: 0.15 + Math.random() * 0.6,
+      sw: Math.random() * 2,
+      sws: 0.008 + Math.random() * 0.02,
+      off: Math.random() * 1000
+    });
+  }
+
+  function animate(time){
+    ctx.clearRect(0,0,w,h);
+    for(var i=0; i<particles.length; i++){
+      var p = particles[i];
+      p.angle += p.spin;
+      p.x += p.sx + Math.sin(time * p.sws + p.off) * 0.3;
+      p.y += p.sy;
+      if(p.y > h + 20 || p.x < -20 || p.x > w + 20){
+        p.x = Math.random() * w;
+        p.y = -10;
+      }
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.angle);
+      ctx.globalAlpha = p.a;
+      ctx.fillStyle = p.c + p.a + ')';
+      ctx.beginPath();
+      ctx.ellipse(0, 0, p.s, p.s * 0.5, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
     }
+    requestAnimationFrame(animate);
+  }
+  animate(0);
+
+  window.addEventListener('resize', function(){
+    w = canvas.width = window.innerWidth;
+    h = canvas.height = window.innerHeight;
   });
-}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
 
-document.querySelectorAll('.card, .timeline-item, .kpi-card, .kpi-verify, .budget-total, .summary-box, .day-card, .competitor-card, .module-header').forEach(el => {
-  observer.observe(el);
-});
-
-// ===== Sticky Nav =====
-const nav = document.getElementById('stickyNav');
-const hero = document.querySelector('.hero');
-const navLinks = document.querySelectorAll('.nav-links a');
-
-window.addEventListener('scroll', () => {
-  const heroBottom = hero.offsetTop + hero.offsetHeight;
-  nav.classList.toggle('visible', window.scrollY > heroBottom - 100);
-  
-  // Active nav link
-  let current = '';
-  document.querySelectorAll('.section[id], .hero').forEach(section => {
-    const top = section.offsetTop - 150;
-    if (window.scrollY >= top) current = section.id || 'hero';
-  });
-  navLinks.forEach(link => {
-    link.classList.toggle('active', link.getAttribute('href') === '#' + current);
-  });
-});
-
-// ===== Particles =====
-const container = document.getElementById('particles');
-for (let i = 0; i < 30; i++) {
-  const p = document.createElement('div');
-  p.className = 'particle';
-  p.style.left = Math.random() * 100 + '%';
-  p.style.animationDelay = Math.random() * 8 + 's';
-  p.style.animationDuration = (6 + Math.random() * 4) + 's';
-  p.style.width = (2 + Math.random() * 4) + 'px';
-  p.style.height = p.style.width;
-  p.style.opacity = 0.1 + Math.random() * 0.3;
-  container.appendChild(p);
-}
+  var sections = document.querySelectorAll('.section');
+  var navLinks = document.querySelectorAll('.nav a');
+  var observer = new IntersectionObserver(function(entries){
+    for(var e=0; e<entries.length; e++){
+      if(entries[e].isIntersecting){
+        var id = entries[e].target.getAttribute('id');
+        for(var l=0; l<navLinks.length; l++){
+          navLinks[l].classList.remove('active');
+          if(navLinks[l].getAttribute('href') === '#' + id) navLinks[l].classList.add('active');
+        }
+      }
+    }
+  }, {threshold:[0.3,0.6]});
+  for(var s=0; s<sections.length; s++) observer.observe(sections[s]);
+})();
 </script>
+
 </body>
 </html>
